@@ -1,0 +1,133 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# PyTorch & Deep Learning
+*.pth
+*.pt
+*.ckpt
+*.safetensor
+!models/SEN2SRLite_mlm/*.safetensor
+*.h5
+*.hdf5
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data files (large datasets)
+data/raw/
+data/subset/*_lr.png
+data/subset/*_hr.png
+data/subset/*.tif
+data/subset_2/*_lr.png
+data/subset_2/*_hr.png
+data/subset_2/*.tif
+data/patches/**/*.png
+data/patches_64/**/*.png
+data/patches_512/**/*.png
+data/tmp/
+
+# Keep directory structure but ignore images
+!.gitkeep
+
+# Model checkpoints (except pretrained)
+models/srcnn/*.pth
+models/srcnn_v2/*.pth
+models/srcnn_v3/*.pth
+models/srresnet/*.pth
+models/srresnet_v2/*.pth
+models/srresnet_v3/*.pth
+
+# Keep pretrained models
+!models/SEN2SRLite_mlm/
+
+# Results & Outputs
+results/classical/**/*.png
+results/classical/**/*.jpg
+results/srcnn/**/*.png
+results/srcnn_v2/**/*.png
+results/srcnn_v3/**/*.png
+results/srresnet/**/*.png
+results/srresnet_v2/**/*.png
+results/srresnet_v3/**/*.png
+results/sen2sr_mlstac/**/*.png
+results/sen2srlite/**/*.png
+results/confidence_maps/**/*.npy
+results/outputs/**/*.png
+results/plots/*.png
+
+# Keep CSV metric files but ignore images
+!results/**/*.csv
+
+# Logs
+*.log
+logs/
+*.out
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Compressed files
+*.zip
+*.tar.gz
+*.rar
+
+# Large binary files
+*.bin
+
+# Editor backups
+*.bak
+*.swp
+
+# Temporary files
+*.cache
+tmp/
+temp/

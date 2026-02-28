@@ -1,0 +1,56 @@
+# src/ml/config.yaml
+# Paths are relative to project root
+
+patch_csv: "data/patches_64/train_patches.csv" 
+val_csv: "data/subset_2/splits_csv/val.csv"
+data_dir: "data/subset_2"
+csv_dir: "data/subset_2/splits_csv"
+final_test_dir: "data/final_test"     # (not needed for training now)
+
+device: "cuda"
+seed: 42
+num_workers: 4
+
+# checkpointing
+checkpoint_interval: 1000  # save every N iterations
+
+# SRCNN (full-image)
+srcnn:
+  batch_size: 32
+  epochs: 10
+  lr: 0.00001
+  save_dir: "models/srcnn"
+
+# SRResNet (patch-based)
+srresnet:
+  # Architecture
+  scale: 4
+  channels: 64
+  n_blocks: 16
+  
+  # Training Parameters
+  lr_patch: 64
+  hr_patch: 256
+  batch_size: 48
+  grad_accum_steps: 2
+  lr: 0.00005
+  
+  # Iteration/Epoch Control
+  total_iters: 20000
+  epochs: 10       
+  val_every_iters: 2500
+  val_every_epochs: 1 
+  
+  save_dir: "models/srresnet"
+  
+  fine_tune:
+    enabled: true
+    epochs: 4
+    lr: 0.00001
+    batch_size: 4
+
+# Evaluation
+eval:
+  batch_size: 1
+  save_results_dir: "results"
+  metrics_csv: "results/metrics_final_test.csv"

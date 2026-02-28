@@ -1,0 +1,36 @@
+
+# --- Core scientific stack ---
+numpy
+pillow
+tqdm
+matplotlib
+pandas
+
+# --- Image processing & metrics ---
+opencv-python
+scikit-image
+lpips
+PyWavelets
+
+
+
+# --- Dataset handling ---
+datasets
+tacoreader
+rasterio
+tqdm
+
+# --- Deep learning ---
+torch
+torchvision
+timm
+huggingface_hub
+
+# --- Optional utilities ---
+json5
+PyYAML
+mlstac
+sen2sr
+git+https://github.com/ESDS-Leipzig/cubo.git
+
+
